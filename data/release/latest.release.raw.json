@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 7941896,
       "digest": "sha256:53e650238211e6af86458c252e896dac30497eb16fecf08dd7fef4d9ce6eec5b",
-      "download_count": 2089,
+      "download_count": 2324,
       "created_at": "2026-11-28T00:03:37Z",
       "updated_at": "2026-11-28T00:03:38Z",
       "browser_download_url": "https://github.com/nektos/act/releases/download/v0.2.99/act_Darwin_arm64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 8599380,
       "digest": "sha256:67129cc527906cad2cbfe90fbae73d0fc9c077d481c8fea2da874c94e0500203",
-      "download_count": 884,
+      "download_count": 1026,
       "created_at": "2026-11-28T00:03:37Z",
       "updated_at": "2026-11-28T00:03:38Z",
       "browser_download_url": "https://github.com/nektos/act/releases/download/v0.2.99/act_Darwin_x86_64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 7662460,
       "digest": "sha256:e7544abd0d74a06fd63a158a45c0f935c54a3f8759bf4c615034b1eb66d3a950",
-      "download_count": 2541,
+      "download_count": 2819,
       "created_at": "2026-11-28T00:03:37Z",
       "updated_at": "2026-11-28T00:03:38Z",
       "browser_download_url": "https://github.com/nektos/act/releases/download/v0.2.99/act_Linux_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 7997141,
       "digest": "sha256:d0fb41a1cce8e2fd069a095bff7caf6ba72fdbce2f71a51a0bc60080768898cb",
-      "download_count": 70,
+      "download_count": 75,
       "created_at": "2026-11-28T00:03:38Z",
       "updated_at": "2026-11-28T00:03:39Z",
       "browser_download_url": "https://github.com/nektos/act/releases/download/v0.2.99/act_Linux_armv6.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 7988502,
       "digest": "sha256:ef748a8f89f47bc288c19b445b550f013c2654fece24920f3f96f831589b78c0",
-      "download_count": 144,
+      "download_count": 153,
       "created_at": "2026-11-28T00:03:38Z",
       "updated_at": "2026-11-28T00:03:39Z",
       "browser_download_url": "https://github.com/nektos/act/releases/download/v0.2.99/act_Linux_armv7.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 8067950,
       "digest": "sha256:446348607a7677a99134fbfb3db98f44e30bac42ea590bdccb1fe8a1f9433551",
-      "download_count": 76,
+      "download_count": 81,
       "created_at": "2026-11-28T00:03:38Z",
       "updated_at": "2026-11-28T00:03:39Z",
       "browser_download_url": "https://github.com/nektos/act/releases/download/v0.2.99/act_Linux_i386.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 7906201,
       "digest": "sha256:eab039d825e815cadb87ce4915e7952485b04c658465fa7c18b57b15c6668f88",
-      "download_count": 77,
+      "download_count": 83,
       "created_at": "2026-11-28T00:03:39Z",
       "updated_at": "2026-11-28T00:03:40Z",
       "browser_download_url": "https://github.com/nektos/act/releases/download/v0.2.99/act_Linux_riscv64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 8491994,
       "digest": "sha256:244abf6b011257ae959be907d618a8243863991020190c9107e151b545e32cdd",
-      "download_count": 25443,
+      "download_count": 28929,
       "created_at": "2026-11-28T00:03:37Z",
       "updated_at": "2026-11-28T00:03:38Z",
       "browser_download_url": "https://github.com/nektos/act/releases/download/v0.2.99/act_Linux_x86_64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 7738181,
       "digest": "sha256:61da54b51aa3bbb4597665d3b42b814ee3b7dce2b3c5462e261a8f62592d709c",
-      "download_count": 204,
+      "download_count": 227,
       "created_at": "2026-11-28T00:03:40Z",
       "updated_at": "2026-11-28T00:03:40Z",
       "browser_download_url": "https://github.com/nektos/act/releases/download/v0.2.99/act_Windows_arm64.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 8388144,
       "digest": "sha256:c6eec4376b040fde85bc57740b2946e2cbefcac7e9cb8cf7e61c7a0aa34275f7",
-      "download_count": 162,
+      "download_count": 179,
       "created_at": "2026-11-28T00:03:38Z",
       "updated_at": "2026-11-28T00:03:39Z",
       "browser_download_url": "https://github.com/nektos/act/releases/download/v0.2.99/act_Windows_i386.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 8704367,
       "digest": "sha256:f65de87205f8a45bf73d8fc63819cab65f60195f1e815a4c472e944af723d6a6",
-      "download_count": 1353,
+      "download_count": 1827,
       "created_at": "2026-11-28T00:03:39Z",
       "updated_at": "2026-11-28T00:03:40Z",
       "browser_download_url": "https://github.com/nektos/act/releases/download/v0.2.99/act_Windows_x86_64.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 981,
       "digest": "sha256:79250f0b65de0255f1c0222db45f8a0983b362ab99f298b3ab13875d5277b00d",
-      "download_count": 10198,
+      "download_count": 11359,
       "created_at": "2026-11-28T00:03:40Z",
       "updated_at": "2026-11-28T00:03:40Z",
       "browser_download_url": "https://github.com/nektos/act/releases/download/v0.2.99/checksums.txt"

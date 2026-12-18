@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 72,954 · **Forks**: 2,148 · **Open issues**: 1,370 · **Contributors**: 215
+- **Stars**: 72,956 · **Forks**: 2,148 · **Open issues**: 1,370 · **Contributors**: 215
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 1 | 22 | 0 | 6 | 1 |
-| last60d | 2026-10-18 | 10 | 21 | 37 | 0 | 12 | 80 |
-| 90d | 2026-09-18 | 10 | 21 | 41 | 4 | 15 | 80 |
-| last180d | 2026-06-20 | 10 | 22 | 67 | 10 | 22 | 80 |
-| 360d | 2025-12-22 | 16 | 31 | 106 | 28 | 31 | 97 |
-| last720d | 2024-12-27 | 29 | 103 | 129 | 141 | 51 | 191 |
+| 30d | 2026-11-18 | 1 | 1 | 22 | 0 | 6 | 1 |
+| last60d | 2026-10-19 | 10 | 21 | 37 | 0 | 12 | 80 |
+| 90d | 2026-09-19 | 10 | 21 | 41 | 4 | 15 | 80 |
+| last180d | 2026-06-21 | 10 | 22 | 67 | 10 | 22 | 80 |
+| 360d | 2025-12-23 | 16 | 31 | 106 | 28 | 31 | 97 |
+| last720d | 2024-12-28 | 29 | 103 | 129 | 141 | 51 | 191 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for act lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:27:08Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:29:01Z._

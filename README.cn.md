@@ -31,8 +31,8 @@ x install act
 评分最低的几项:
 
 - **Code-Review** (0/10) — Found 1/25 approved changesets -- score normalized to 0
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **CI-Tests** (-1/10) — internal error: internal error: Client.Repositories.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Alt…
+- **SAST** (-1/10) — internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although …
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install act
 
 ## 流行度
 
-- **Star**: 72,979 · **Fork**: 2,150 · **开放 issue**: 1,371 · **贡献者**: 215
+- **Star**: 72,982 · **Fork**: 2,153 · **开放 issue**: 1,371 · **贡献者**: 215
 
 ## 累计统计
 
-- **发布数**: 107 · **已合并 PR**: 1083 · **开放 PR**: 137 · **已关闭 issue**: 1195 · **开放 issue**: 176 · **提交数**: 1397
+- **发布数**: 107 · **已合并 PR**: 1083 · **开放 PR**: 138 · **已关闭 issue**: 1195 · **开放 issue**: 176 · **提交数**: 1397
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 0 | 17 | 0 | 6 | 1 |
-| last60d | 2026-10-22 | 10 | 21 | 38 | 0 | 13 | 79 |
-| 90d | 2026-09-22 | 10 | 21 | 42 | 2 | 15 | 80 |
-| last180d | 2026-06-24 | 10 | 22 | 68 | 10 | 22 | 80 |
-| 360d | 2025-12-26 | 16 | 31 | 107 | 28 | 32 | 95 |
-| last720d | 2024-12-31 | 29 | 100 | 130 | 137 | 52 | 187 |
+| 30d | 2026-11-22 | 1 | 0 | 18 | 0 | 6 | 1 |
+| last60d | 2026-10-23 | 10 | 21 | 39 | 0 | 13 | 79 |
+| 90d | 2026-09-23 | 10 | 21 | 43 | 2 | 15 | 80 |
+| last180d | 2026-06-25 | 10 | 22 | 69 | 9 | 22 | 80 |
+| 360d | 2025-12-27 | 16 | 31 | 108 | 28 | 32 | 95 |
+| last720d | 2025-01-01 | 29 | 100 | 131 | 137 | 51 | 186 |
 
 ## Release 资产
 
@@ -91,4 +91,4 @@ act 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:46:28Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:47:33Z._

@@ -31,8 +31,8 @@ Overall score: **6.8 / 10**
 Lowest-scoring checks:
 
 - **Code-Review** (0/10) — Found 1/25 approved changesets -- score normalized to 0
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **CI-Tests** (-1/10) — internal error: internal error: Client.Repositories.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Alt…
+- **SAST** (-1/10) — internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although …
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 72,979 · **Forks**: 2,150 · **Open issues**: 1,371 · **Contributors**: 215
+- **Stars**: 72,982 · **Forks**: 2,153 · **Open issues**: 1,371 · **Contributors**: 215
 
 ## Totals (cumulative)
 
-- **Releases**: 107 · **Merged PRs**: 1083 · **Open PRs**: 137 · **Closed issues**: 1195 · **Open issues**: 176 · **Commits**: 1397
+- **Releases**: 107 · **Merged PRs**: 1083 · **Open PRs**: 138 · **Closed issues**: 1195 · **Open issues**: 176 · **Commits**: 1397
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 0 | 17 | 0 | 6 | 1 |
-| last60d | 2026-10-22 | 10 | 21 | 38 | 0 | 13 | 79 |
-| 90d | 2026-09-22 | 10 | 21 | 42 | 2 | 15 | 80 |
-| last180d | 2026-06-24 | 10 | 22 | 68 | 10 | 22 | 80 |
-| 360d | 2025-12-26 | 16 | 31 | 107 | 28 | 32 | 95 |
-| last720d | 2024-12-31 | 29 | 100 | 130 | 137 | 52 | 187 |
+| 30d | 2026-11-22 | 1 | 0 | 18 | 0 | 6 | 1 |
+| last60d | 2026-10-23 | 10 | 21 | 39 | 0 | 13 | 79 |
+| 90d | 2026-09-23 | 10 | 21 | 43 | 2 | 15 | 80 |
+| last180d | 2026-06-25 | 10 | 22 | 69 | 9 | 22 | 80 |
+| 360d | 2025-12-27 | 16 | 31 | 108 | 28 | 32 | 95 |
+| last720d | 2025-01-01 | 29 | 100 | 131 | 137 | 51 | 186 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for act lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:46:27Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:47:32Z._

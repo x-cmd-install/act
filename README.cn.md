@@ -31,8 +31,8 @@ x install act
 评分最低的几项:
 
 - **Code-Review** (0/10) — Found 1/25 approved changesets -- score normalized to 0
-- **CI-Tests** (-1/10) — internal error: internal error: Client.Repositories.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Alt…
-- **SAST** (-1/10) — internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although …
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -48,7 +48,7 @@ x install act
 
 ## 流行度
 
-- **Star**: 73,039 · **Fork**: 2,153 · **开放 issue**: 1,376 · **贡献者**: 215
+- **Star**: 73,053 · **Fork**: 2,152 · **开放 issue**: 1,376 · **贡献者**: 215
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install act
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 0 | 21 | 0 | 10 | 0 |
-| last60d | 2026-10-29 | 7 | 4 | 45 | 0 | 18 | 9 |
-| 90d | 2026-09-29 | 10 | 21 | 49 | 2 | 21 | 80 |
-| last180d | 2026-07-01 | 10 | 22 | 75 | 9 | 27 | 80 |
-| 360d | 2026-01-02 | 15 | 29 | 113 | 28 | 38 | 94 |
-| last720d | 2025-01-07 | 28 | 97 | 137 | 135 | 57 | 182 |
+| 30d | 2026-11-29 | 0 | 0 | 21 | 0 | 10 | 0 |
+| last60d | 2026-10-30 | 7 | 3 | 45 | 0 | 18 | 9 |
+| 90d | 2026-09-30 | 10 | 21 | 49 | 2 | 21 | 80 |
+| last180d | 2026-07-02 | 10 | 22 | 75 | 9 | 27 | 80 |
+| 360d | 2026-01-03 | 15 | 29 | 113 | 28 | 38 | 94 |
+| last720d | 2025-01-08 | 28 | 97 | 137 | 135 | 57 | 182 |
 
 ## Release 资产
 
@@ -91,4 +91,4 @@ act 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T06:45:02Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:15:05Z._

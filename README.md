@@ -31,8 +31,8 @@ Overall score: **6.8 / 10**
 Lowest-scoring checks:
 
 - **Code-Review** (0/10) — Found 1/25 approved changesets -- score normalized to 0
-- **CI-Tests** (-1/10) — internal error: internal error: Client.Repositories.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Alt…
-- **SAST** (-1/10) — internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although …
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 73,039 · **Forks**: 2,153 · **Open issues**: 1,376 · **Contributors**: 215
+- **Stars**: 73,053 · **Forks**: 2,152 · **Open issues**: 1,376 · **Contributors**: 215
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 0 | 21 | 0 | 10 | 0 |
-| last60d | 2026-10-29 | 7 | 4 | 45 | 0 | 18 | 9 |
-| 90d | 2026-09-29 | 10 | 21 | 49 | 2 | 21 | 80 |
-| last180d | 2026-07-01 | 10 | 22 | 75 | 9 | 27 | 80 |
-| 360d | 2026-01-02 | 15 | 29 | 113 | 28 | 38 | 94 |
-| last720d | 2025-01-07 | 28 | 97 | 137 | 135 | 57 | 182 |
+| 30d | 2026-11-29 | 0 | 0 | 21 | 0 | 10 | 0 |
+| last60d | 2026-10-30 | 7 | 3 | 45 | 0 | 18 | 9 |
+| 90d | 2026-09-30 | 10 | 21 | 49 | 2 | 21 | 80 |
+| last180d | 2026-07-02 | 10 | 22 | 75 | 9 | 27 | 80 |
+| 360d | 2026-01-03 | 15 | 29 | 113 | 28 | 38 | 94 |
+| last720d | 2025-01-08 | 28 | 97 | 137 | 135 | 57 | 182 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for act lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:45:01Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:15:05Z._
